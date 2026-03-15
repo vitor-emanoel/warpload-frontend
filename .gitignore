@@ -1,0 +1,20 @@
+# Dependências — nunca sobe (pode ter 300MB+)
+node_modules/
+
+# Build gerado — o Vercel gera isso sozinho
+dist/
+
+# Variáveis de ambiente — CUIDADO com segredos
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Obs: .env.production PODE subir pois só tem a URL pública da API
+# Se tivesse senhas ou chaves de API, não subiria
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
